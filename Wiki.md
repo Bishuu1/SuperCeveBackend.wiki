@@ -3,10 +3,10 @@
 ## Para usar el SuperCeveBackend:  
 
 1.- Clonar este repositorio con git clone.  
-2.- Haber instalado ya MongoDB https://www.mongodb.com/try/download/community
-3.- Ejecutar MongoDB como servicio.
-4.- Instalar los módulos necesarios con npm install.
-4.- Ejecutar SuperCeveBackend desde la terminal con el comando npm start.
+2.- Haber instalado ya MongoDB https://www.mongodb.com/try/download/community  
+3.- Ejecutar MongoDB como servicio.  
+4.- Instalar los módulos necesarios con npm install.  
+4.- Ejecutar SuperCeveBackend desde la terminal con el comando npm start.  
   
 SuperCeveBackend se ejecuta en el puerto 4000 de forma predeterminada, pudiendo acceder a la plataforma desde la uri http://localhost:4000/
   
